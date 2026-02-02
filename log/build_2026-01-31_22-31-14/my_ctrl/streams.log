@@ -1,0 +1,27 @@
+[0.736s] Invoking command in '/home/dungnd/ros2_ws/src/my_ctrl': PYTHONPATH=/home/dungnd/ros2_ws/build/my_ctrl/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dungnd/ros2_ws/install/my_ctrl/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_ctrl build --build-base /home/dungnd/ros2_ws/build/my_ctrl/build install --record /home/dungnd/ros2_ws/build/my_ctrl/install.log --single-version-externally-managed install_data
+[1.029s] running egg_info
+[1.029s] writing ../../build/my_ctrl/my_ctrl.egg-info/PKG-INFO
+[1.030s] writing dependency_links to ../../build/my_ctrl/my_ctrl.egg-info/dependency_links.txt
+[1.030s] writing entry points to ../../build/my_ctrl/my_ctrl.egg-info/entry_points.txt
+[1.030s] writing requirements to ../../build/my_ctrl/my_ctrl.egg-info/requires.txt
+[1.030s] writing top-level names to ../../build/my_ctrl/my_ctrl.egg-info/top_level.txt
+[1.032s] reading manifest file '../../build/my_ctrl/my_ctrl.egg-info/SOURCES.txt'
+[1.033s] writing manifest file '../../build/my_ctrl/my_ctrl.egg-info/SOURCES.txt'
+[1.033s] running build
+[1.034s] running build_py
+[1.034s] copying my_ctrl/hello_subscriber.py -> /home/dungnd/ros2_ws/build/my_ctrl/build/lib/my_ctrl
+[1.034s] running install
+[1.034s] running install_lib
+[1.035s] copying /home/dungnd/ros2_ws/build/my_ctrl/build/lib/my_ctrl/hello_subscriber.py -> /home/dungnd/ros2_ws/install/my_ctrl/lib/python3.10/site-packages/my_ctrl
+[1.036s] byte-compiling /home/dungnd/ros2_ws/install/my_ctrl/lib/python3.10/site-packages/my_ctrl/hello_subscriber.py to hello_subscriber.cpython-310.pyc
+[1.037s] running install_data
+[1.037s] running install_egg_info
+[1.039s] removing '/home/dungnd/ros2_ws/install/my_ctrl/lib/python3.10/site-packages/my_ctrl-0.0.0-py3.10.egg-info' (and everything under it)
+[1.039s] Copying ../../build/my_ctrl/my_ctrl.egg-info to /home/dungnd/ros2_ws/install/my_ctrl/lib/python3.10/site-packages/my_ctrl-0.0.0-py3.10.egg-info
+[1.040s] running install_scripts
+[1.061s] Installing draw_circle script to /home/dungnd/ros2_ws/install/my_ctrl/lib/my_ctrl
+[1.061s] Installing hello_publisher script to /home/dungnd/ros2_ws/install/my_ctrl/lib/my_ctrl
+[1.061s] Installing hello_subscriber script to /home/dungnd/ros2_ws/install/my_ctrl/lib/my_ctrl
+[1.062s] Installing test_hello script to /home/dungnd/ros2_ws/install/my_ctrl/lib/my_ctrl
+[1.062s] writing list of installed files to '/home/dungnd/ros2_ws/build/my_ctrl/install.log'
+[1.086s] Invoked command in '/home/dungnd/ros2_ws/src/my_ctrl' returned '0': PYTHONPATH=/home/dungnd/ros2_ws/build/my_ctrl/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dungnd/ros2_ws/install/my_ctrl/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_ctrl build --build-base /home/dungnd/ros2_ws/build/my_ctrl/build install --record /home/dungnd/ros2_ws/build/my_ctrl/install.log --single-version-externally-managed install_data

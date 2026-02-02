@@ -1,0 +1,9 @@
+#GOAL
+int64 target_number
+float64 period
+---
+#RESULD
+int64 reached_number
+---
+#FEEDBACK
+int64 current_number

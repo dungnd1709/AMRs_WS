@@ -1,0 +1,49 @@
+[0.744s] Invoking command in '/home/dungnd/ros2_ws/src/my_ctrl': PYTHONPATH=/home/dungnd/ros2_ws/build/my_ctrl/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dungnd/ros2_ws/install/my_ctrl/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_ctrl build --build-base /home/dungnd/ros2_ws/build/my_ctrl/build install --record /home/dungnd/ros2_ws/build/my_ctrl/install.log --single-version-externally-managed install_data
+[1.038s] running egg_info
+[1.039s] creating ../../build/my_ctrl/my_ctrl.egg-info
+[1.039s] writing ../../build/my_ctrl/my_ctrl.egg-info/PKG-INFO
+[1.039s] writing dependency_links to ../../build/my_ctrl/my_ctrl.egg-info/dependency_links.txt
+[1.040s] writing entry points to ../../build/my_ctrl/my_ctrl.egg-info/entry_points.txt
+[1.040s] writing requirements to ../../build/my_ctrl/my_ctrl.egg-info/requires.txt
+[1.040s] writing top-level names to ../../build/my_ctrl/my_ctrl.egg-info/top_level.txt
+[1.040s] writing manifest file '../../build/my_ctrl/my_ctrl.egg-info/SOURCES.txt'
+[1.042s] reading manifest file '../../build/my_ctrl/my_ctrl.egg-info/SOURCES.txt'
+[1.043s] writing manifest file '../../build/my_ctrl/my_ctrl.egg-info/SOURCES.txt'
+[1.043s] running build
+[1.043s] running build_py
+[1.043s] creating /home/dungnd/ros2_ws/build/my_ctrl/build
+[1.044s] creating /home/dungnd/ros2_ws/build/my_ctrl/build/lib
+[1.044s] creating /home/dungnd/ros2_ws/build/my_ctrl/build/lib/my_ctrl
+[1.044s] copying my_ctrl/hello_publisher.py -> /home/dungnd/ros2_ws/build/my_ctrl/build/lib/my_ctrl
+[1.044s] copying my_ctrl/hello_subscriber.py -> /home/dungnd/ros2_ws/build/my_ctrl/build/lib/my_ctrl
+[1.044s] copying my_ctrl/draw_circle.py -> /home/dungnd/ros2_ws/build/my_ctrl/build/lib/my_ctrl
+[1.044s] copying my_ctrl/hello.py -> /home/dungnd/ros2_ws/build/my_ctrl/build/lib/my_ctrl
+[1.044s] copying my_ctrl/__init__.py -> /home/dungnd/ros2_ws/build/my_ctrl/build/lib/my_ctrl
+[1.044s] running install
+[1.044s] running install_lib
+[1.045s] creating /home/dungnd/ros2_ws/install/my_ctrl/lib/python3.10/site-packages/my_ctrl
+[1.045s] copying /home/dungnd/ros2_ws/build/my_ctrl/build/lib/my_ctrl/hello_publisher.py -> /home/dungnd/ros2_ws/install/my_ctrl/lib/python3.10/site-packages/my_ctrl
+[1.046s] copying /home/dungnd/ros2_ws/build/my_ctrl/build/lib/my_ctrl/hello_subscriber.py -> /home/dungnd/ros2_ws/install/my_ctrl/lib/python3.10/site-packages/my_ctrl
+[1.046s] copying /home/dungnd/ros2_ws/build/my_ctrl/build/lib/my_ctrl/draw_circle.py -> /home/dungnd/ros2_ws/install/my_ctrl/lib/python3.10/site-packages/my_ctrl
+[1.046s] copying /home/dungnd/ros2_ws/build/my_ctrl/build/lib/my_ctrl/hello.py -> /home/dungnd/ros2_ws/install/my_ctrl/lib/python3.10/site-packages/my_ctrl
+[1.046s] copying /home/dungnd/ros2_ws/build/my_ctrl/build/lib/my_ctrl/__init__.py -> /home/dungnd/ros2_ws/install/my_ctrl/lib/python3.10/site-packages/my_ctrl
+[1.046s] byte-compiling /home/dungnd/ros2_ws/install/my_ctrl/lib/python3.10/site-packages/my_ctrl/hello_publisher.py to hello_publisher.cpython-310.pyc
+[1.047s] byte-compiling /home/dungnd/ros2_ws/install/my_ctrl/lib/python3.10/site-packages/my_ctrl/hello_subscriber.py to hello_subscriber.cpython-310.pyc
+[1.047s] byte-compiling /home/dungnd/ros2_ws/install/my_ctrl/lib/python3.10/site-packages/my_ctrl/draw_circle.py to draw_circle.cpython-310.pyc
+[1.048s] byte-compiling /home/dungnd/ros2_ws/install/my_ctrl/lib/python3.10/site-packages/my_ctrl/hello.py to hello.cpython-310.pyc
+[1.048s] byte-compiling /home/dungnd/ros2_ws/install/my_ctrl/lib/python3.10/site-packages/my_ctrl/__init__.py to __init__.cpython-310.pyc
+[1.048s] running install_data
+[1.048s] creating /home/dungnd/ros2_ws/install/my_ctrl/share/ament_index
+[1.049s] creating /home/dungnd/ros2_ws/install/my_ctrl/share/ament_index/resource_index
+[1.049s] creating /home/dungnd/ros2_ws/install/my_ctrl/share/ament_index/resource_index/packages
+[1.049s] copying resource/my_ctrl -> /home/dungnd/ros2_ws/install/my_ctrl/share/ament_index/resource_index/packages
+[1.049s] copying package.xml -> /home/dungnd/ros2_ws/install/my_ctrl/share/my_ctrl
+[1.049s] running install_egg_info
+[1.051s] Copying ../../build/my_ctrl/my_ctrl.egg-info to /home/dungnd/ros2_ws/install/my_ctrl/lib/python3.10/site-packages/my_ctrl-0.0.0-py3.10.egg-info
+[1.052s] running install_scripts
+[1.073s] Installing draw_circle script to /home/dungnd/ros2_ws/install/my_ctrl/lib/my_ctrl
+[1.073s] Installing hello_publisher script to /home/dungnd/ros2_ws/install/my_ctrl/lib/my_ctrl
+[1.073s] Installing hello_subscriber script to /home/dungnd/ros2_ws/install/my_ctrl/lib/my_ctrl
+[1.073s] Installing test_hello script to /home/dungnd/ros2_ws/install/my_ctrl/lib/my_ctrl
+[1.074s] writing list of installed files to '/home/dungnd/ros2_ws/build/my_ctrl/install.log'
+[1.098s] Invoked command in '/home/dungnd/ros2_ws/src/my_ctrl' returned '0': PYTHONPATH=/home/dungnd/ros2_ws/build/my_ctrl/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dungnd/ros2_ws/install/my_ctrl/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_ctrl build --build-base /home/dungnd/ros2_ws/build/my_ctrl/build install --record /home/dungnd/ros2_ws/build/my_ctrl/install.log --single-version-externally-managed install_data

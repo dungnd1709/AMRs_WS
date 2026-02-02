@@ -1,0 +1,112 @@
+[0.000000] (-) TimerEvent: {}
+[0.000610] (my_ctrl) JobQueued: {'identifier': 'my_ctrl', 'dependencies': OrderedDict()}
+[0.000987] (my_robot_interfaces) JobQueued: {'identifier': 'my_robot_interfaces', 'dependencies': OrderedDict()}
+[0.001011] (my_ctrl) JobStarted: {'identifier': 'my_ctrl'}
+[0.008948] (my_robot_interfaces) JobStarted: {'identifier': 'my_robot_interfaces'}
+[0.099707] (-) TimerEvent: {}
+[0.199985] (-) TimerEvent: {}
+[0.300287] (-) TimerEvent: {}
+[0.316893] (my_robot_interfaces) JobProgress: {'identifier': 'my_robot_interfaces', 'progress': 'cmake'}
+[0.317549] (my_robot_interfaces) Command: {'cmd': ['/usr/bin/cmake', '/home/dungnd/ros2_ws/src/my_robot_interfaces', '-DCMAKE_INSTALL_PREFIX=/home/dungnd/ros2_ws/install/my_robot_interfaces'], 'cwd': '/home/dungnd/ros2_ws/build/my_robot_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'dungnd'), ('SSH_CLIENT', '100.105.10.94 48844 22'), ('LC_TIME', 'vi_VN'), ('XDG_SESSION_TYPE', 'tty'), ('STM32CubeMX_PATH', '/home/dungnd/IDE/STM32/STM32CubeMX'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/dungnd'), ('OLDPWD', '/home/dungnd'), ('SSH_TTY', '/dev/pts/5'), ('ROS_PYTHON_VERSION', '3'), ('LC_MONETARY', 'vi_VN'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'dungnd'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('STM32_PRG_PATH', '/home/dungnd/IDE/STM32/STM32CubeProgrammer/bin'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '110'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/dungnd/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/dungnd/.local/bin:/home/dungnd/.local/bin:/home/dungnd/ardu_ws/Micro-XRCE-DDS-Gen/scripts'), ('LC_ADDRESS', 'vi_VN'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'vi_VN'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'vi_VN'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'vi_VN'), ('LC_IDENTIFICATION', 'vi_VN'), ('PWD', '/home/dungnd/ros2_ws/build/my_robot_interfaces'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '100.105.10.94 48844 100.125.54.9 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'vi_VN'), ('LC_PAPER', 'vi_VN'), ('COLCON', '1')]), 'shell': False}
+[0.396345] (my_robot_interfaces) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.400380] (-) TimerEvent: {}
+[0.462767] (my_robot_interfaces) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.474189] (my_robot_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.500483] (-) TimerEvent: {}
+[0.551840] (my_robot_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.560213] (my_robot_interfaces) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.560811] (my_robot_interfaces) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.561685] (my_robot_interfaces) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.565814] (my_robot_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.600627] (-) TimerEvent: {}
+[0.652623] (my_robot_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.661367] (my_robot_interfaces) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.661749] (my_robot_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.662367] (my_robot_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.674232] (my_robot_interfaces) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.700740] (-) TimerEvent: {}
+[0.776002] (my_ctrl) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/my_ctrl', 'build', '--build-base', '/home/dungnd/ros2_ws/build/my_ctrl/build', 'install', '--record', '/home/dungnd/ros2_ws/build/my_ctrl/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/dungnd/ros2_ws/src/my_ctrl', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'dungnd', 'SSH_CLIENT': '100.105.10.94 48844 22', 'LC_TIME': 'vi_VN', 'XDG_SESSION_TYPE': 'tty', 'STM32CubeMX_PATH': '/home/dungnd/IDE/STM32/STM32CubeMX', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'pam', 'HOME': '/home/dungnd', 'OLDPWD': '/home/dungnd', 'SSH_TTY': '/dev/pts/5', 'ROS_PYTHON_VERSION': '3', 'LC_MONETARY': 'vi_VN', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'ROS_DISTRO': 'humble', 'LOGNAME': 'dungnd', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'STM32_PRG_PATH': '/home/dungnd/IDE/STM32/STM32CubeProgrammer/bin', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '110', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/dungnd/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/dungnd/.local/bin:/home/dungnd/.local/bin:/home/dungnd/ardu_ws/Micro-XRCE-DDS-Gen/scripts', 'LC_ADDRESS': 'vi_VN', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LC_TELEPHONE': 'vi_VN', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'SHELL': '/bin/bash', 'LC_NAME': 'vi_VN', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'vi_VN', 'LC_IDENTIFICATION': 'vi_VN', 'PWD': '/home/dungnd/ros2_ws/build/my_ctrl', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '100.105.10.94 48844 100.125.54.9 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/dungnd/ros2_ws/build/my_ctrl/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dungnd/ros2_ws/install/my_ctrl/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'vi_VN', 'LC_PAPER': 'vi_VN', 'COLCON': '1'}, 'shell': False}
+[0.800853] (-) TimerEvent: {}
+[0.844117] (my_robot_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.900985] (-) TimerEvent: {}
+[0.953493] (my_robot_interfaces) StdoutLine: {'line': b'-- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[1.001136] (-) TimerEvent: {}
+[1.016682] (my_robot_interfaces) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.024201] (my_robot_interfaces) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.036041] (my_robot_interfaces) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[1.056238] (my_robot_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.079484] (my_robot_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.088456] (my_ctrl) StdoutLine: {'line': b'running egg_info\n'}
+[1.089090] (my_ctrl) StdoutLine: {'line': b'writing ../../build/my_ctrl/my_ctrl.egg-info/PKG-INFO\n'}
+[1.089595] (my_ctrl) StdoutLine: {'line': b'writing dependency_links to ../../build/my_ctrl/my_ctrl.egg-info/dependency_links.txt\n'}
+[1.089864] (my_ctrl) StdoutLine: {'line': b'writing entry points to ../../build/my_ctrl/my_ctrl.egg-info/entry_points.txt\n'}
+[1.090044] (my_ctrl) StdoutLine: {'line': b'writing requirements to ../../build/my_ctrl/my_ctrl.egg-info/requires.txt\n'}
+[1.090215] (my_ctrl) StdoutLine: {'line': b'writing top-level names to ../../build/my_ctrl/my_ctrl.egg-info/top_level.txt\n'}
+[1.092195] (my_ctrl) StdoutLine: {'line': b"reading manifest file '../../build/my_ctrl/my_ctrl.egg-info/SOURCES.txt'\n"}
+[1.093212] (my_ctrl) StdoutLine: {'line': b"writing manifest file '../../build/my_ctrl/my_ctrl.egg-info/SOURCES.txt'\n"}
+[1.093487] (my_ctrl) StdoutLine: {'line': b'running build\n'}
+[1.093582] (my_ctrl) StdoutLine: {'line': b'running build_py\n'}
+[1.093956] (my_ctrl) StdoutLine: {'line': b'running install\n'}
+[1.094321] (my_ctrl) StdoutLine: {'line': b'running install_lib\n'}
+[1.095846] (my_ctrl) StdoutLine: {'line': b'running install_data\n'}
+[1.096014] (my_ctrl) StdoutLine: {'line': b'running install_egg_info\n'}
+[1.097914] (my_ctrl) StdoutLine: {'line': b"removing '/home/dungnd/ros2_ws/install/my_ctrl/lib/python3.10/site-packages/my_ctrl-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[1.098312] (my_ctrl) StdoutLine: {'line': b'Copying ../../build/my_ctrl/my_ctrl.egg-info to /home/dungnd/ros2_ws/install/my_ctrl/lib/python3.10/site-packages/my_ctrl-0.0.0-py3.10.egg-info\n'}
+[1.099332] (my_ctrl) StdoutLine: {'line': b'running install_scripts\n'}
+[1.101194] (-) TimerEvent: {}
+[1.122102] (my_ctrl) StdoutLine: {'line': b'Installing draw_circle script to /home/dungnd/ros2_ws/install/my_ctrl/lib/my_ctrl\n'}
+[1.122387] (my_ctrl) StdoutLine: {'line': b'Installing hello_publisher script to /home/dungnd/ros2_ws/install/my_ctrl/lib/my_ctrl\n'}
+[1.122504] (my_ctrl) StdoutLine: {'line': b'Installing hello_subscriber script to /home/dungnd/ros2_ws/install/my_ctrl/lib/my_ctrl\n'}
+[1.122665] (my_ctrl) StdoutLine: {'line': b'Installing mul_two_ints_service script to /home/dungnd/ros2_ws/install/my_ctrl/lib/my_ctrl\n'}
+[1.122794] (my_ctrl) StdoutLine: {'line': b'Installing test_hello script to /home/dungnd/ros2_ws/install/my_ctrl/lib/my_ctrl\n'}
+[1.123262] (my_ctrl) StdoutLine: {'line': b"writing list of installed files to '/home/dungnd/ros2_ws/build/my_ctrl/install.log'\n"}
+[1.147336] (my_robot_interfaces) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[1.151424] (my_robot_interfaces) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.152396] (my_ctrl) CommandEnded: {'returncode': 0}
+[1.163500] (my_ctrl) JobEnded: {'identifier': 'my_ctrl', 'rc': 0}
+[1.201284] (-) TimerEvent: {}
+[1.258148] (my_robot_interfaces) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[1.289014] (my_robot_interfaces) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[1.301379] (-) TimerEvent: {}
+[1.334652] (my_robot_interfaces) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.347753] (my_robot_interfaces) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[1.401510] (-) TimerEvent: {}
+[1.426861] (my_robot_interfaces) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[1.427511] (my_robot_interfaces) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.501627] (-) TimerEvent: {}
+[1.504223] (my_robot_interfaces) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.505493] (my_robot_interfaces) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.578555] (my_robot_interfaces) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[1.596493] (my_robot_interfaces) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[1.601738] (-) TimerEvent: {}
+[1.651876] (my_robot_interfaces) StderrLine: {'line': b"Error parsing '/home/dungnd/ros2_ws/src/my_robot_interfaces/package.xml':\n"}
+[1.699419] (my_robot_interfaces) StderrLine: {'line': b'Traceback (most recent call last):\n'}
+[1.699807] (my_robot_interfaces) StderrLine: {'line': b'  File "/opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 150, in <module>\n'}
+[1.699903] (my_robot_interfaces) StderrLine: {'line': b'    main()\n'}
+[1.699966] (my_robot_interfaces) StderrLine: {'line': b'  File "/opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 53, in main\n'}
+[1.700024] (my_robot_interfaces) StderrLine: {'line': b'    raise e\n'}
+[1.700138] (my_robot_interfaces) StderrLine: {'line': b'  File "/opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 49, in main\n'}
+[1.700251] (my_robot_interfaces) StderrLine: {'line': b'    package = parse_package_string(\n'}
+[1.700328] (my_robot_interfaces) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/catkin_pkg/package.py", line 786, in parse_package_string\n'}
+[1.700480] (my_robot_interfaces) StderrLine: {'line': b"    raise InvalidPackage('Error(s):%s' % (''.join(['\\n- %s' % e for e in errors])), filename)\n"}
+[1.700574] (my_robot_interfaces) StderrLine: {'line': b"catkin_pkg.package.InvalidPackage: Error(s) in package '/home/dungnd/ros2_ws/src/my_robot_interfaces/package.xml':\n"}
+[1.700652] (my_robot_interfaces) StderrLine: {'line': b'Error(s):\n'}
+[1.700714] (my_robot_interfaces) StderrLine: {'line': b'- The manifest of package "my_robot_interfaces" (with format version 3) must not contain the following tags: member_of_groups\n'}
+[1.701845] (-) TimerEvent: {}
+[1.715901] (my_robot_interfaces) StderrLine: {'line': b'\x1b[31mCMake Error at /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:95 (message):\n'}
+[1.716111] (my_robot_interfaces) StderrLine: {'line': b'  execute_process(/usr/bin/python3\n'}
+[1.716187] (my_robot_interfaces) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py\n'}
+[1.716251] (my_robot_interfaces) StderrLine: {'line': b'  /home/dungnd/ros2_ws/src/my_robot_interfaces/package.xml\n'}
+[1.716311] (my_robot_interfaces) StderrLine: {'line': b'  /home/dungnd/ros2_ws/build/my_robot_interfaces/ament_cmake_core/package.cmake)\n'}
+[1.716368] (my_robot_interfaces) StderrLine: {'line': b'  returned error code 1\n'}
+[1.716424] (my_robot_interfaces) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.716480] (my_robot_interfaces) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)\n'}
+[1.716536] (my_robot_interfaces) StderrLine: {'line': b'  /opt/ros/humble/share/ament_lint_auto/cmake/ament_lint_auto_find_test_dependencies.cmake:31 (ament_package_xml)\n'}
+[1.716600] (my_robot_interfaces) StderrLine: {'line': b'  CMakeLists.txt:22 (ament_lint_auto_find_test_dependencies)\n'}
+[1.716657] (my_robot_interfaces) StderrLine: {'line': b'\n'}
+[1.716713] (my_robot_interfaces) StderrLine: {'line': b'\x1b[0m\n'}
+[1.716768] (my_robot_interfaces) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[1.716831] (my_robot_interfaces) StdoutLine: {'line': b'See also "/home/dungnd/ros2_ws/build/my_robot_interfaces/CMakeFiles/CMakeOutput.log".\n'}
+[1.726258] (my_robot_interfaces) CommandEnded: {'returncode': 1}
+[1.726916] (my_robot_interfaces) JobEnded: {'identifier': 'my_robot_interfaces', 'rc': 1}
+[1.737539] (-) EventReactorShutdown: {}

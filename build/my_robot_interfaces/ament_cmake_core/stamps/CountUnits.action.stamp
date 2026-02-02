@@ -1,0 +1,9 @@
+#GOAD
+int64 target_number
+float64 period
+---
+#FEEDBACK
+int64 current_number
+---
+#RESULT
+int64 reached_number

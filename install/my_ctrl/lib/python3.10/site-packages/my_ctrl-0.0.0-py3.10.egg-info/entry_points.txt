@@ -1,0 +1,7 @@
+[console_scripts]
+draw_circle = my_ctrl.draw_circle:main
+hello_publisher = my_ctrl.hello_publisher:main
+hello_subscriber = my_ctrl.hello_subscriber:main
+mul_two_ints_service = my_ctrl.mul_two_ints:main
+test_hello = my_ctrl.hello:main
+

@@ -1,0 +1,24 @@
+[0.791s] Invoking command in '/home/dungnd/ros2_ws/src/my_action': PYTHONPATH=/home/dungnd/ros2_ws/build/my_action/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dungnd/ros2_ws/install/my_action/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_action build --build-base /home/dungnd/ros2_ws/build/my_action/build install --record /home/dungnd/ros2_ws/build/my_action/install.log --single-version-externally-managed install_data
+[1.089s] running egg_info
+[1.090s] writing ../../build/my_action/my_action.egg-info/PKG-INFO
+[1.090s] writing dependency_links to ../../build/my_action/my_action.egg-info/dependency_links.txt
+[1.091s] writing entry points to ../../build/my_action/my_action.egg-info/entry_points.txt
+[1.091s] writing requirements to ../../build/my_action/my_action.egg-info/requires.txt
+[1.091s] writing top-level names to ../../build/my_action/my_action.egg-info/top_level.txt
+[1.093s] reading manifest file '../../build/my_action/my_action.egg-info/SOURCES.txt'
+[1.094s] writing manifest file '../../build/my_action/my_action.egg-info/SOURCES.txt'
+[1.094s] running build
+[1.094s] running build_py
+[1.094s] copying my_action/count_until_server.py -> /home/dungnd/ros2_ws/build/my_action/build/lib/my_action
+[1.094s] running install
+[1.095s] running install_lib
+[1.095s] copying /home/dungnd/ros2_ws/build/my_action/build/lib/my_action/count_until_server.py -> /home/dungnd/ros2_ws/install/my_action/lib/python3.10/site-packages/my_action
+[1.096s] byte-compiling /home/dungnd/ros2_ws/install/my_action/lib/python3.10/site-packages/my_action/count_until_server.py to count_until_server.cpython-310.pyc
+[1.097s] running install_data
+[1.097s] running install_egg_info
+[1.099s] removing '/home/dungnd/ros2_ws/install/my_action/lib/python3.10/site-packages/my_action-0.0.0-py3.10.egg-info' (and everything under it)
+[1.099s] Copying ../../build/my_action/my_action.egg-info to /home/dungnd/ros2_ws/install/my_action/lib/python3.10/site-packages/my_action-0.0.0-py3.10.egg-info
+[1.100s] running install_scripts
+[1.121s] Installing count_until_server script to /home/dungnd/ros2_ws/install/my_action/lib/my_action
+[1.121s] writing list of installed files to '/home/dungnd/ros2_ws/build/my_action/install.log'
+[1.147s] Invoked command in '/home/dungnd/ros2_ws/src/my_action' returned '0': PYTHONPATH=/home/dungnd/ros2_ws/build/my_action/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dungnd/ros2_ws/install/my_action/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_action build --build-base /home/dungnd/ros2_ws/build/my_action/build install --record /home/dungnd/ros2_ws/build/my_action/install.log --single-version-externally-managed install_data
